@@ -1,0 +1,33 @@
+{
+	"name": "prompt-kit",
+	"version": "0.1.0",
+	"description": "Turn a rough, half-formed request into a precise prompt grounded in this project's actual conventions, structure, and constraints — before any work starts.",
+	"author": {
+		"name": "prompt-kit",
+		"url": "https://github.com/prompt-kit"
+	},
+	"homepage": "https://github.com/prompt-kit",
+	"repository": "https://github.com/prompt-kit/prompt-kit",
+	"license": "MIT",
+	"keywords": [
+		"prompt",
+		"refine",
+		"context",
+		"productivity"
+	],
+	"skills": "./skills/",
+	"interface": {
+		"displayName": "Prompt Kit",
+		"shortDescription": "Rewrite rough requests into project-grounded prompts",
+		"developerName": "prompt-kit",
+		"category": "Productivity",
+		"capabilities": [
+			"Read"
+		],
+		"websiteURL": "https://github.com/prompt-kit",
+		"defaultPrompt": [
+			"Refine this into a proper prompt: make the login flow better",
+			"Sharpen my last request before you act on it."
+		]
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"name": "prompt-kit-marketplace",
+	"description": "Prompt Kit for Codex — rewrite rough requests into project-grounded prompts.",
+	"owner": {
+		"name": "prompt-kit"
+	},
+	"plugins": [
+		{
+			"name": "prompt-kit",
+			"source": "./plugins/prompt-kit",
+			"description": "Turn a rough, half-formed request into a precise prompt grounded in this project's actual conventions, structure, and constraints — before any work starts.",
+			"category": "development",
+			"keywords": [
+				"prompt",
+				"refine",
+				"context",
+				"productivity"
+			]
+		}
+	]
+}
